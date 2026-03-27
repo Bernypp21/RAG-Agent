@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-chroma
+langchain-google-genai
+langchain-community
+langchain-experimental
+unstructured
+youtube-transcript-api
+GitPython
